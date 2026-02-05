@@ -1,0 +1,48 @@
+Total Slides: 11
+
+--- Slide 1 ---
+Title: No Title
+  Shape 1: Team Name :...
+  Shape 2: Problem Statement :...
+  Shape 3: Team Leader Name :...
+
+--- Slide 2 ---
+Title: No Title
+  Shape 1: Brief about the Idea:...
+
+--- Slide 3 ---
+Title: No Title
+  Shape 1: Your solution should be able to explain the follow...
+
+--- Slide 4 ---
+Title: No Title
+  Shape 1: List of features offered by the solution
+It is alw...
+
+--- Slide 5 ---
+Title: No Title
+  Shape 1: Process flow diagram or Use-case diagram
+Add a flo...
+
+--- Slide 6 ---
+Title: No Title
+  Shape 1: Wireframes/Mock diagrams of the proposed solution ...
+
+--- Slide 7 ---
+Title: No Title
+  Shape 1: Architecture diagram of the proposed solution:...
+
+--- Slide 8 ---
+Title: No Title
+  Shape 1: Technologies to be used in the solution:...
+
+--- Slide 9 ---
+Title: No Title
+  Shape 1: Estimated implementation cost (optional):...
+
+--- Slide 10 ---
+Title: No Title
+  Shape 1: Add as per the requirements for the hackathon:...
+
+--- Slide 11 ---
+Title: No Title
